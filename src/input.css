@@ -54,3 +54,40 @@
     @apply font-display text-3xl md:text-4xl;
   }
 }
+/* Filtros de catálogo: controles nativos, sin JavaScript. */
+#catalog-filter:has(#category-camisas:checked) #catalog-grid > article:not([data-category="camisas"]) { display: none; }
+#catalog-filter:has(#category-pantalones:checked) #catalog-grid > article:not([data-category="pantalones"]) { display: none; }
+#catalog-filter:has(#category-calzado:checked) #catalog-grid > article:not([data-category="calzado"]) { display: none; }
+#catalog-filter:has(#category-accesorios:checked) #catalog-grid > article:not([data-category="accesorios"]) { display: none; }
+#catalog-filter:has(#size-S:checked) #catalog-grid > article:not([data-sizes~="S"]) { display: none; }
+#catalog-filter:has(#size-M:checked) #catalog-grid > article:not([data-sizes~="M"]) { display: none; }
+#catalog-filter:has(#size-L:checked) #catalog-grid > article:not([data-sizes~="L"]) { display: none; }
+#catalog-filter:has(#size-XL:checked) #catalog-grid > article:not([data-sizes~="XL"]) { display: none; }
+#catalog-filter:has(#size-39:checked) #catalog-grid > article:not([data-sizes~="39"]) { display: none; }
+#catalog-filter:has(#size-40:checked) #catalog-grid > article:not([data-sizes~="40"]) { display: none; }
+#catalog-filter:has(#size-41:checked) #catalog-grid > article:not([data-sizes~="41"]) { display: none; }
+#catalog-filter:has(#size-42:checked) #catalog-grid > article:not([data-sizes~="42"]) { display: none; }
+#catalog-filter:has(#size-U:checked) #catalog-grid > article:not([data-sizes~="U"]) { display: none; }
+#catalog-filter:has(#category-camisas:checked):has(#size-39:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-camisas:checked):has(#size-40:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-camisas:checked):has(#size-41:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-camisas:checked):has(#size-42:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-camisas:checked):has(#size-U:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-pantalones:checked):has(#size-39:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-pantalones:checked):has(#size-40:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-pantalones:checked):has(#size-41:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-pantalones:checked):has(#size-42:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-pantalones:checked):has(#size-U:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-calzado:checked):has(#size-S:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-calzado:checked):has(#size-M:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-calzado:checked):has(#size-L:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-calzado:checked):has(#size-XL:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-calzado:checked):has(#size-U:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-accesorios:checked):has(#size-S:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-accesorios:checked):has(#size-M:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-accesorios:checked):has(#size-L:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-accesorios:checked):has(#size-XL:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-accesorios:checked):has(#size-39:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-accesorios:checked):has(#size-40:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-accesorios:checked):has(#size-41:checked) #catalog-empty { display: block; }
+#catalog-filter:has(#category-accesorios:checked):has(#size-42:checked) #catalog-empty { display: block; }

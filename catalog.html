@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catálogo académico de veinte prendas y accesorios de moda francesa.">
+  <title>Colección | RIVE ATELIER</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="border-b border-black/10 bg-paper">
+  <div class="container-site flex flex-wrap items-center justify-between gap-4 py-5">
+    <a href="index.html" class="font-display text-xl tracking-widest">
+      RIVE ATELIER
+    </a>
+
+    <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-5 text-sm">
+      <a href="index.html">Inicio</a>
+      <a href="catalog.html">Colección</a>
+      <a href="cart.html">Carrito</a>
+
+      <details class="relative">
+        <summary class="cursor-pointer">Mi cuenta</summary>
+        <div class="absolute right-0 z-20 mt-2 w-44 border bg-white p-4">
+          <p class="text-sm">Cuenta de demostración</p>
+          <a href="cart.html" class="mt-2 block underline">Mis compras</a>
+        </div>
+      </details>
+    </nav>
+
+    <form action="catalog.html" class="flex w-full gap-2 sm:w-auto">
+      <label for="search" class="sr-only">Buscar productos</label>
+      <input id="search" name="q" type="search"
+        placeholder="Buscar productos"
+        class="field min-w-0 text-sm">
+      <button type="submit" class="btn-primary text-sm">Buscar</button>
+    </form>
+  </div>
+</header>
+
+<main id="contenido" class="container-site py-10 md:py-16">
+<h1 class="section-title">La colección</h1>
+<p class="mt-3 max-w-2xl">Veinte piezas de demostración. Selecciona una categoría y una talla para explorar el catálogo.</p>
+<section id="catalog-filter" aria-label="Catálogo y filtros" class="mt-8">
+  <div class="space-y-5 border border-black/10 bg-white p-5">
+    <fieldset><legend class="mb-3 font-medium">Categoría</legend><div class="flex flex-wrap gap-2"><label class="inline-flex items-center gap-2 rounded-sm border border-black/20 bg-white px-3 py-2"><input type="radio" id="category-all" name="category" value="all" checked> Todas</label> <label id="camisas" class="inline-flex items-center gap-2 rounded-sm border border-black/20 bg-white px-3 py-2"><input type="radio" id="category-camisas" name="category" value="camisas"> Camisas</label> <label id="pantalones" class="inline-flex items-center gap-2 rounded-sm border border-black/20 bg-white px-3 py-2"><input type="radio" id="category-pantalones" name="category" value="pantalones"> Pantalones</label> <label id="calzado" class="inline-flex items-center gap-2 rounded-sm border border-black/20 bg-white px-3 py-2"><input type="radio" id="category-calzado" name="category" value="calzado"> Calzado</label> <label id="accesorios" class="inline-flex items-center gap-2 rounded-sm border border-black/20 bg-white px-3 py-2"><input type="radio" id="category-accesorios" name="category" value="accesorios"> Accesorios</label></div></fieldset>
+    <fieldset><legend class="mb-3 font-medium">Talla</legend><div class="flex flex-wrap gap-2"><label class="inline-flex items-center gap-2 rounded-sm border border-black/20 bg-white px-3 py-2"><input type="radio" id="size-all" name="size" value="all" checked> Todas</label> <label class="inline-flex items-center gap-2 rounded-sm border border-black/20 bg-white px-3 py-2"><input type="radio" id="size-S" name="size" value="S"> S</label> <label class="inline-flex items-center gap-2 rounded-sm border border-black/20 bg-white px-3 py-2"><input type="radio" id="size-M" name="size" value="M"> M</label> <label class="inline-flex items-center gap-2 rounded-sm border border-black/20 bg-white px-3 py-2"><input type="radio" id="size-L" name="size" value="L"> L</label> <label class="inline-flex items-center gap-2 rounded-sm border border-black/20 bg-white px-3 py-2"><input type="radio" id="size-XL" name="size" value="XL"> XL</label> <label class="inline-flex items-center gap-2 rounded-sm border border-black/20 bg-white px-3 py-2"><input type="radio" id="size-39" name="size" value="39"> 39</label> <label class="inline-flex items-center gap-2 rounded-sm border border-black/20 bg-white px-3 py-2"><input type="radio" id="size-40" name="size" value="40"> 40</label> <label class="inline-flex items-center gap-2 rounded-sm border border-black/20 bg-white px-3 py-2"><input type="radio" id="size-41" name="size" value="41"> 41</label> <label class="inline-flex items-center gap-2 rounded-sm border border-black/20 bg-white px-3 py-2"><input type="radio" id="size-42" name="size" value="42"> 42</label> <label class="inline-flex items-center gap-2 rounded-sm border border-black/20 bg-white px-3 py-2"><input type="radio" id="size-U" name="size" value="U"> Única</label></div></fieldset>
+    <p class="text-sm">Para restablecer los filtros, selecciona Todas en ambos grupos. Las tallas numéricas corresponden a calzado.</p>
+  </div>
+  <div id="catalog-grid" class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+    <article class="product-card min-w-0" data-category="camisas" data-sizes="S M L XL">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Camisa Saint-Germain"><path d="M90 55 L125 35 L175 35 L210 55 L255 110 L210 140 L195 115 L195 255 L105 255 L105 115 L90 140 L45 110 Z" fill="#D8CDBB" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Camisa Saint-Germain</h2><p class="mt-2 font-medium">89 €</p><p class="mt-1 text-xs">Tallas: S M L XL</p><a href="product.html" class="mt-3 inline-block underline">Ver detalle</a></div>
+</article><article class="product-card min-w-0" data-category="camisas" data-sizes="S M L">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Camisa Marais"><path d="M90 55 L125 35 L175 35 L210 55 L255 110 L210 140 L195 115 L195 255 L105 255 L105 115 L90 140 L45 110 Z" fill="#A9B6C2" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Camisa Marais</h2><p class="mt-2 font-medium">79 €</p><p class="mt-1 text-xs">Tallas: S M L</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="camisas" data-sizes="M L XL">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Camisa Vendôme"><path d="M90 55 L125 35 L175 35 L210 55 L255 110 L210 140 L195 115 L195 255 L105 255 L105 115 L90 140 L45 110 Z" fill="#F5F2EB" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Camisa Vendôme</h2><p class="mt-2 font-medium">95 €</p><p class="mt-1 text-xs">Tallas: M L XL</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="camisas" data-sizes="S M XL">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Camisa Tuileries"><path d="M90 55 L125 35 L175 35 L210 55 L255 110 L210 140 L195 115 L195 255 L105 255 L105 115 L90 140 L45 110 Z" fill="#536653" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Camisa Tuileries</h2><p class="mt-2 font-medium">85 €</p><p class="mt-1 text-xs">Tallas: S M XL</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="camisas" data-sizes="S L XL">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Camisa Étoile"><path d="M90 55 L125 35 L175 35 L210 55 L255 110 L210 140 L195 115 L195 255 L105 255 L105 115 L90 140 L45 110 Z" fill="#916B60" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Camisa Étoile</h2><p class="mt-2 font-medium">99 €</p><p class="mt-1 text-xs">Tallas: S L XL</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="pantalones" data-sizes="S M L XL">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Pantalón Montmartre"><path d="M90 40 H210 L225 265 H160 L150 130 L140 265 H75 Z" fill="#536653" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Pantalón Montmartre</h2><p class="mt-2 font-medium">119 €</p><p class="mt-1 text-xs">Tallas: S M L XL</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="pantalones" data-sizes="S M L">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Pantalón Louvre"><path d="M90 40 H210 L225 265 H160 L150 130 L140 265 H75 Z" fill="#414744" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Pantalón Louvre</h2><p class="mt-2 font-medium">109 €</p><p class="mt-1 text-xs">Tallas: S M L</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="pantalones" data-sizes="M L XL">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Pantalón Seine"><path d="M90 40 H210 L225 265 H160 L150 130 L140 265 H75 Z" fill="#D8CDBB" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Pantalón Seine</h2><p class="mt-2 font-medium">125 €</p><p class="mt-1 text-xs">Tallas: M L XL</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="pantalones" data-sizes="S M XL">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Pantalón Concorde"><path d="M90 40 H210 L225 265 H160 L150 130 L140 265 H75 Z" fill="#775443" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Pantalón Concorde</h2><p class="mt-2 font-medium">115 €</p><p class="mt-1 text-xs">Tallas: S M XL</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="pantalones" data-sizes="S L XL">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Pantalón Passy"><path d="M90 40 H210 L225 265 H160 L150 130 L140 265 H75 Z" fill="#A9B6C2" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Pantalón Passy</h2><p class="mt-2 font-medium">129 €</p><p class="mt-1 text-xs">Tallas: S L XL</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="calzado" data-sizes="39 40 41 42">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Mocasín Rivoli"><path d="M45 160 Q90 155 115 100 L165 115 Q190 170 255 185 L265 220 H40 Z" fill="#775443" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Mocasín Rivoli</h2><p class="mt-2 font-medium">139 €</p><p class="mt-1 text-xs">Tallas: 39 40 41 42</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="calzado" data-sizes="39 40 41">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Mocasín Bastille"><path d="M45 160 Q90 155 115 100 L165 115 Q190 170 255 185 L265 220 H40 Z" fill="#343434" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Mocasín Bastille</h2><p class="mt-2 font-medium">129 €</p><p class="mt-1 text-xs">Tallas: 39 40 41</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="calzado" data-sizes="40 41 42">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Zapato Palais"><path d="M45 160 Q90 155 115 100 L165 115 Q190 170 255 185 L265 220 H40 Z" fill="#916B60" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Zapato Palais</h2><p class="mt-2 font-medium">149 €</p><p class="mt-1 text-xs">Tallas: 40 41 42</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="calzado" data-sizes="39 40 42">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Zapato Luxembourg"><path d="M45 160 Q90 155 115 100 L165 115 Q190 170 255 185 L265 220 H40 Z" fill="#536653" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Zapato Luxembourg</h2><p class="mt-2 font-medium">145 €</p><p class="mt-1 text-xs">Tallas: 39 40 42</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="calzado" data-sizes="39 41 42">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Mocasín Victor Hugo"><path d="M45 160 Q90 155 115 100 L165 115 Q190 170 255 185 L265 220 H40 Z" fill="#AD9061" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Mocasín Victor Hugo</h2><p class="mt-2 font-medium">155 €</p><p class="mt-1 text-xs">Tallas: 39 41 42</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="accesorios" data-sizes="U">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Bolso Madeleine"><path d="M65 100 H235 L250 250 H50 Z M110 100 V75 Q150 10 190 75 V100" fill="#AD9061" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Bolso Madeleine</h2><p class="mt-2 font-medium">159 €</p><p class="mt-1 text-xs">Tallas: U</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="accesorios" data-sizes="U">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Bolso Opéra"><path d="M65 100 H235 L250 250 H50 Z M110 100 V75 Q150 10 190 75 V100" fill="#916B60" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Bolso Opéra</h2><p class="mt-2 font-medium">149 €</p><p class="mt-1 text-xs">Tallas: U</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="accesorios" data-sizes="U">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Bolso Monceau"><path d="M65 100 H235 L250 250 H50 Z M110 100 V75 Q150 10 190 75 V100" fill="#536653" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Bolso Monceau</h2><p class="mt-2 font-medium">135 €</p><p class="mt-1 text-xs">Tallas: U</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="accesorios" data-sizes="U">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Bolso Dauphine"><path d="M65 100 H235 L250 250 H50 Z M110 100 V75 Q150 10 190 75 V100" fill="#343434" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Bolso Dauphine</h2><p class="mt-2 font-medium">145 €</p><p class="mt-1 text-xs">Tallas: U</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article><article class="product-card min-w-0" data-category="accesorios" data-sizes="U">
+<svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Bolso République"><path d="M65 100 H235 L250 250 H50 Z M110 100 V75 Q150 10 190 75 V100" fill="#D8CDBB" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg>
+<div class="p-4"><h2 class="text-lg">Bolso République</h2><p class="mt-2 font-medium">169 €</p><p class="mt-1 text-xs">Tallas: U</p><p class="mt-3 text-xs text-ink">Producto de muestra</p></div>
+</article>
+  </div>
+  <p id="catalog-empty" class="mt-6 hidden border border-black/20 p-4">No hay productos para esta combinación. Prueba otra talla o categoría.</p>
+</section>
+</main>
+<footer class="mt-16 bg-ink text-white">
+  <div class="container-site grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
+    <section>
+      <h2 class="text-xl tracking-widest">RIVE ATELIER</h2>
+      <p class="mt-4 text-sm">Elegancia cotidiana. Inspiración francesa.</p>
+    </section>
+
+    <section>
+      <h2 class="mb-4 text-lg">Colecciones</h2>
+      <ul class="space-y-2 text-sm">
+        <li><a href="catalog.html#calzado">Calzado</a></li>
+        <li><a href="catalog.html#camisas">Camisas</a></li>
+        <li><a href="catalog.html#pantalones">Pantalones</a></li>
+        <li><a href="catalog.html#accesorios">Accesorios</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="mb-4 text-lg">Información</h2>
+      <details class="mb-2 text-sm">
+        <summary class="cursor-pointer">Términos y condiciones</summary>
+        <p class="mt-2">Prototipo académico sin ventas reales.</p>
+      </details>
+      <details class="mb-2 text-sm">
+        <summary class="cursor-pointer">Privacidad</summary>
+        <p class="mt-2">No se recopilan datos para uso comercial.</p>
+      </details>
+      <details class="text-sm">
+        <summary class="cursor-pointer">Sobre nosotros</summary>
+        <p class="mt-2">Marca ficticia de moda francesa.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2 class="mb-4 text-lg">Contacto</h2>
+      <p class="text-sm">Proyecto académico de 4Geeks.</p>
+      <p class="mt-2 text-sm">Sin atención comercial.</p>
+    </section>
+  </div>
+
+  <div class="border-t border-white/20 py-5 text-center text-xs">
+    RIVE ATELIER — Demostración académica
+  </div>
+</footer>
+
+</body>
+</html>
