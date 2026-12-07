@@ -1,0 +1,179 @@
+{
+  "browser": "Edg/158.0.4370.61",
+  "widths": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "results": [
+    {
+      "ok": true,
+      "message": "index.html 320px: viewport=320, client=305, scroll=305, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "index.html 390px: viewport=390, client=375, scroll=375, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "index.html 768px: viewport=768, client=753, scroll=753, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "index.html 1440px: viewport=1440, client=1425, scroll=1425, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "index.html: metadatos, landmarks e IDs"
+    },
+    {
+      "ok": true,
+      "message": "index.html: etiquetas de controles e imagenes"
+    },
+    {
+      "ok": true,
+      "message": "index.html: sin JavaScript ejecutable"
+    },
+    {
+      "ok": true,
+      "message": "Organization: JSON-LD local"
+    },
+    {
+      "ok": true,
+      "message": "catalog.html 320px: viewport=320, client=305, scroll=305, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "catalog.html 390px: viewport=390, client=375, scroll=375, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "catalog.html 768px: viewport=768, client=753, scroll=753, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "catalog.html 1440px: viewport=1440, client=1425, scroll=1425, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "Catalogo: cuatro columnas en escritorio"
+    },
+    {
+      "ok": true,
+      "message": "catalog.html: metadatos, landmarks e IDs"
+    },
+    {
+      "ok": true,
+      "message": "catalog.html: etiquetas de controles e imagenes"
+    },
+    {
+      "ok": true,
+      "message": "catalog.html: sin JavaScript ejecutable"
+    },
+    {
+      "ok": true,
+      "message": "Catalogo: 20 productos, 50 combinaciones de filtros. "
+    },
+    {
+      "ok": true,
+      "message": "product.html 320px: viewport=320, client=305, scroll=305, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "product.html 390px: viewport=390, client=375, scroll=375, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "product.html 768px: viewport=768, client=753, scroll=753, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "product.html 1440px: viewport=1440, client=1425, scroll=1425, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "product.html: metadatos, landmarks e IDs"
+    },
+    {
+      "ok": true,
+      "message": "product.html: etiquetas de controles e imagenes"
+    },
+    {
+      "ok": true,
+      "message": "product.html: sin JavaScript ejecutable"
+    },
+    {
+      "ok": true,
+      "message": "Product: JSON-LD coherente con nombre, referencia y descripcion visibles"
+    },
+    {
+      "ok": true,
+      "message": "cart.html 320px: viewport=320, client=305, scroll=305, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "cart.html 390px: viewport=390, client=375, scroll=375, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "cart.html 768px: viewport=768, client=753, scroll=753, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "cart.html 1440px: viewport=1440, client=1425, scroll=1425, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "cart.html: metadatos, landmarks e IDs"
+    },
+    {
+      "ok": true,
+      "message": "cart.html: etiquetas de controles e imagenes"
+    },
+    {
+      "ok": true,
+      "message": "cart.html: sin JavaScript ejecutable"
+    },
+    {
+      "ok": true,
+      "message": "Carrito: tres productos e importes esperados"
+    },
+    {
+      "ok": true,
+      "message": "checkout.html 320px: viewport=320, client=305, scroll=305, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "checkout.html 390px: viewport=390, client=375, scroll=375, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "checkout.html 768px: viewport=768, client=753, scroll=753, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "checkout.html 1440px: viewport=1440, client=1425, scroll=1425, CSS=true"
+    },
+    {
+      "ok": true,
+      "message": "checkout.html: metadatos, landmarks e IDs"
+    },
+    {
+      "ok": true,
+      "message": "checkout.html: etiquetas de controles e imagenes"
+    },
+    {
+      "ok": true,
+      "message": "checkout.html: sin JavaScript ejecutable"
+    },
+    {
+      "ok": true,
+      "message": "Checkout: tres etapas y controles de demostracion sin envio de datos"
+    },
+    {
+      "ok": true,
+      "message": "Enlaces y anclas: 67 comprobados; rotos: []"
+    }
+  ]
+}
