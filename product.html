@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Detalle de la camisa Saint-Germain, referencia RA-C001, prototipo académico.">
+  <title>Camisa Saint-Germain | RIVE ATELIER</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="border-b border-black/10 bg-paper">
+  <div class="container-site flex flex-wrap items-center justify-between gap-4 py-5">
+    <a href="index.html" class="font-display text-xl tracking-widest">
+      RIVE ATELIER
+    </a>
+
+    <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-5 text-sm">
+      <a href="index.html">Inicio</a>
+      <a href="catalog.html">Colección</a>
+      <a href="cart.html">Carrito</a>
+
+      <details class="relative">
+        <summary class="cursor-pointer">Mi cuenta</summary>
+        <div class="absolute right-0 z-20 mt-2 w-44 border bg-white p-4">
+          <p class="text-sm">Cuenta de demostración</p>
+          <a href="cart.html" class="mt-2 block underline">Mis compras</a>
+        </div>
+      </details>
+    </nav>
+
+    <form action="catalog.html" class="flex w-full gap-2 sm:w-auto">
+      <label for="search" class="sr-only">Buscar productos</label>
+      <input id="search" name="q" type="search"
+        placeholder="Buscar productos"
+        class="field min-w-0 text-sm">
+      <button type="submit" class="btn-primary text-sm">Buscar</button>
+    </form>
+  </div>
+</header>
+
+<main id="contenido" class="container-site py-10 md:py-16">
+<nav aria-label="Ruta de navegación" class="mb-6 text-sm"><a href="index.html" class="underline">Inicio</a> / <a href="catalog.html" class="underline">Colección</a> / Camisa Saint-Germain</nav>
+<section class="grid items-start gap-8 md:grid-cols-2 lg:gap-12" aria-labelledby="product-title">
+  <figure class="min-w-0"><svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]" role="img" aria-label="Ilustración de Camisa Saint-Germain"><path d="M90 55 L125 35 L175 35 L210 55 L255 110 L210 140 L195 115 L195 255 L105 255 L105 115 L90 140 L45 110 Z" fill="#D8CDBB" stroke="#202520" stroke-width="2" stroke-linejoin="round"/></svg><figcaption class="mt-2 text-sm">Ilustración provisional del producto.</figcaption></figure>
+  <div class="min-w-0"><h1 id="product-title" class="section-title">Camisa Saint-Germain</h1><p class="mt-3 text-sm">Referencia: RA-C001</p><p class="mt-6 text-3xl font-medium">89 €</p><p class="mt-3 leading-relaxed">Una camisa de corte relajado, inspirada en el estilo parisino. Color arena.</p>
+  <div class="mt-8 grid gap-5 sm:grid-cols-2">
+    <div><label for="product-size" class="mb-2 block">Talla</label><select id="product-size" class="field"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select></div>
+    <div><label for="product-quantity" class="mb-2 block">Cantidad</label><input id="product-quantity" class="field" type="number" min="1" max="5" value="1"></div>
+  </div><a href="cart.html" class="btn-primary mt-6 w-full">Agregar al carrito</a><p class="mt-3 text-sm">Demostración: las selecciones no se guardan; el carrito contiene tres productos de ejemplo.</p></div>
+</section>
+<section class="mt-12 border-t border-black/20 pt-8" aria-labelledby="details-title"><h2 id="details-title" class="section-title">Detalles y cuidados</h2><div class="mt-5 grid gap-6 md:grid-cols-2"><div><h3 class="text-xl">Materiales</h3><p class="mt-2">Composición ficticia: 100 % algodón. Lavado suave a 30 °C, secado al aire.</p></div><div><h3 class="text-xl">Usos recomendados</h3><p class="mt-2">Oficina informal, paseos urbanos y ocasiones cotidianas. Combina con pantalones de corte recto.</p></div></div></section>
+</main>
+<footer class="mt-16 bg-ink text-white">
+  <div class="container-site grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
+    <section>
+      <h2 class="text-xl tracking-widest">RIVE ATELIER</h2>
+      <p class="mt-4 text-sm">Elegancia cotidiana. Inspiración francesa.</p>
+    </section>
+
+    <section>
+      <h2 class="mb-4 text-lg">Colecciones</h2>
+      <ul class="space-y-2 text-sm">
+        <li><a href="catalog.html#calzado">Calzado</a></li>
+        <li><a href="catalog.html#camisas">Camisas</a></li>
+        <li><a href="catalog.html#pantalones">Pantalones</a></li>
+        <li><a href="catalog.html#accesorios">Accesorios</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="mb-4 text-lg">Información</h2>
+      <details class="mb-2 text-sm">
+        <summary class="cursor-pointer">Términos y condiciones</summary>
+        <p class="mt-2">Prototipo académico sin ventas reales.</p>
+      </details>
+      <details class="mb-2 text-sm">
+        <summary class="cursor-pointer">Privacidad</summary>
+        <p class="mt-2">No se recopilan datos para uso comercial.</p>
+      </details>
+      <details class="text-sm">
+        <summary class="cursor-pointer">Sobre nosotros</summary>
+        <p class="mt-2">Marca ficticia de moda francesa.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2 class="mb-4 text-lg">Contacto</h2>
+      <p class="text-sm">Proyecto académico de 4Geeks.</p>
+      <p class="mt-2 text-sm">Sin atención comercial.</p>
+    </section>
+  </div>
+
+  <div class="border-t border-white/20 py-5 text-center text-xs">
+    RIVE ATELIER — Demostración académica
+  </div>
+</footer>
+
+</body>
+</html>
