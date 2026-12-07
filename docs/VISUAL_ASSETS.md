@@ -1,0 +1,2 @@
+# Recursos visuales
+Los 20 packshots, una imagen de detalle y una imagen de campaña son composiciones originales generadas con IA para la marca ficticia del ejercicio, optimizadas en WebP y almacenadas localmente. Se utilizan exclusivamente como representaciones conceptuales y no como evidencia de productos físicos. No se descargaron fotografías de terceros ni se reproducen marcas ajenas. La imagen de campaña muestra modelos sintéticos.
