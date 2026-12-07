@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #202520;
+  --color-paper: #F5F2EB;
+  --color-gold: #AD9061;
+  --color-olive: #536653;
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-body: Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-paper text-ink font-body antialiased;
+  }
+
+  h1, h2, h3 {
+    @apply font-display;
+  }
+
+  :focus-visible {
+    outline: 2px solid #536653;
+    outline-offset: 4px;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center
+      bg-ink px-6 py-3 text-white
+      transition-colors hover:bg-olive;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center
+      border border-ink px-6 py-3 text-ink
+      transition-colors hover:bg-ink hover:text-white;
+  }
+
+  .product-card {
+    @apply overflow-hidden bg-white;
+  }
+
+  .field {
+    @apply w-full border border-gray-400
+      bg-white px-4 py-3;
+  }
+
+  .section-title {
+    @apply font-display text-3xl md:text-4xl;
+  }
+}
