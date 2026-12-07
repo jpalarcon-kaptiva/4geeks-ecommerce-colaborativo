@@ -1,0 +1,29 @@
+<header class="border-b border-black/10 bg-paper">
+  <div class="container-site flex flex-wrap items-center justify-between gap-4 py-5">
+    <a href="index.html" class="font-display text-xl tracking-widest">
+      RIVE ATELIER
+    </a>
+
+    <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-5 text-sm">
+      <a href="index.html">Inicio</a>
+      <a href="catalog.html">Colección</a>
+      <a href="cart.html">Carrito</a>
+
+      <details class="relative">
+        <summary class="cursor-pointer">Mi cuenta</summary>
+        <div class="absolute right-0 z-20 mt-2 w-44 border bg-white p-4">
+          <p class="text-sm">Cuenta de demostración</p>
+          <a href="cart.html" class="mt-2 block underline">Mis compras</a>
+        </div>
+      </details>
+    </nav>
+
+    <form action="catalog.html" class="flex w-full gap-2 sm:w-auto">
+      <label for="search" class="sr-only">Buscar productos</label>
+      <input id="search" name="q" type="search"
+        placeholder="Buscar productos"
+        class="field min-w-0 text-sm">
+      <button type="submit" class="btn-primary text-sm">Buscar</button>
+    </form>
+  </div>
+</header>
