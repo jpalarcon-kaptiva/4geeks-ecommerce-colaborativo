@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Proceso de compra simulado en tres etapas, sin envío de datos ni pagos.">
+  <title>Checkout | RIVE ATELIER</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="border-b border-black/10 bg-paper">
+  <div class="container-site flex flex-wrap items-center justify-between gap-4 py-5">
+    <a href="index.html" class="font-display text-xl tracking-widest">
+      RIVE ATELIER
+    </a>
+
+    <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-5 text-sm">
+      <a href="index.html">Inicio</a>
+      <a href="catalog.html">Colección</a>
+      <a href="cart.html">Carrito</a>
+
+      <details class="relative">
+        <summary class="cursor-pointer">Mi cuenta</summary>
+        <div class="absolute right-0 z-20 mt-2 w-44 border bg-white p-4">
+          <p class="text-sm">Cuenta de demostración</p>
+          <a href="cart.html" class="mt-2 block underline">Mis compras</a>
+        </div>
+      </details>
+    </nav>
+
+    <form action="catalog.html" class="flex w-full gap-2 sm:w-auto">
+      <label for="search" class="sr-only">Buscar productos</label>
+      <input id="search" name="q" type="search"
+        placeholder="Buscar productos"
+        class="field min-w-0 text-sm">
+      <button type="submit" class="btn-primary text-sm">Buscar</button>
+    </form>
+  </div>
+</header>
+
+<main id="contenido" class="container-site py-10 md:py-16">
+<h1 class="section-title">Finalizar compra</h1><p class="mt-3 max-w-2xl">Demostración académica. Los campos son ejemplos de solo lectura. No ingreses información real.</p>
+<nav aria-label="Etapas de compra" class="mt-6"><ol class="flex flex-wrap gap-3 text-sm"><li><a class="btn-secondary" href="#personal">1. Datos personales</a></li><li><a class="btn-secondary" href="#delivery">2. Entrega</a></li><li><a class="btn-secondary" href="#payment">3. Pago</a></li></ol></nav>
+<div class="mt-8 grid items-start gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
+<form class="min-w-0 space-y-6" aria-label="Formulario de compra de demostración" autocomplete="off">
+<fieldset id="personal" class="scroll-mt-4 border border-black/20 bg-white p-5"><legend class="px-2 font-display text-xl">1. Datos personales</legend><div class="grid gap-4 sm:grid-cols-2"><div><label for="demo-name" class="mb-2 block">Nombre</label><input id="demo-name" type="text" value="Cliente de prueba" readonly class="field" autocomplete="off"></div><div><label for="demo-email" class="mb-2 block">Correo</label><input id="demo-email" type="email" value="demo@example.invalid" readonly class="field" autocomplete="off"></div></div><a href="#delivery" class="btn-secondary mt-5">Continuar a entrega</a></fieldset>
+<fieldset id="delivery" class="scroll-mt-4 border border-black/20 bg-white p-5"><legend class="px-2 font-display text-xl">2. Dirección de entrega</legend><div class="grid gap-4 sm:grid-cols-2"><div><label for="demo-address" class="mb-2 block">Dirección</label><input id="demo-address" type="text" value="Calle ficticia 123" readonly class="field" autocomplete="off"></div><div><label for="demo-city" class="mb-2 block">Ciudad</label><input id="demo-city" type="text" value="París (ejemplo)" readonly class="field" autocomplete="off"></div><div><label for="demo-postcode" class="mb-2 block">Código postal</label><input id="demo-postcode" type="text" value="00000" readonly class="field" autocomplete="off"></div><div><label for="demo-country" class="mb-2 block">País</label><input id="demo-country" type="text" value="Francia (ejemplo)" readonly class="field" autocomplete="off"></div></div><a href="#payment" class="btn-secondary mt-5">Continuar a pago</a></fieldset>
+<fieldset id="payment" class="scroll-mt-4 border border-black/20 bg-white p-5"><legend class="px-2 font-display text-xl">3. Pago con tarjeta (simulado)</legend><div class="grid gap-4 sm:grid-cols-2"><div><label for="demo-cardholder" class="mb-2 block">Titular</label><input id="demo-cardholder" type="text" value="Cliente de prueba" readonly class="field" autocomplete="off"></div><div><label for="demo-card" class="mb-2 block">Número de tarjeta</label><input id="demo-card" type="text" value="•••• •••• •••• ••••" readonly class="field" autocomplete="off"></div><div><label for="demo-expiry" class="mb-2 block">Vencimiento</label><input id="demo-expiry" type="text" value="MM/AA" readonly class="field" autocomplete="off"></div><div><label for="demo-cvv" class="mb-2 block">Código de seguridad</label><input id="demo-cvv" type="text" value="•••" readonly class="field" autocomplete="off"></div></div><button type="button" disabled class="btn-primary mt-6 cursor-not-allowed opacity-60">Confirmar compra (desactivado)</button><p class="mt-3 text-sm">No se transmiten datos ni se procesan pagos.</p></fieldset>
+</form><aside class="border border-black/10 bg-white p-6"><h2 class="text-2xl">Tu pedido</h2><p class="mt-4">3 productos de ejemplo</p><p class="mt-4 border-t pt-4 font-bold">Total: 416,40 €</p><a href="cart.html" class="btn-secondary mt-6 w-full">Volver al carrito</a></aside></div>
+</main>
+<footer class="mt-16 bg-ink text-white">
+  <div class="container-site grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
+    <section>
+      <h2 class="text-xl tracking-widest">RIVE ATELIER</h2>
+      <p class="mt-4 text-sm">Elegancia cotidiana. Inspiración francesa.</p>
+    </section>
+
+    <section>
+      <h2 class="mb-4 text-lg">Colecciones</h2>
+      <ul class="space-y-2 text-sm">
+        <li><a href="catalog.html#calzado">Calzado</a></li>
+        <li><a href="catalog.html#camisas">Camisas</a></li>
+        <li><a href="catalog.html#pantalones">Pantalones</a></li>
+        <li><a href="catalog.html#accesorios">Accesorios</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="mb-4 text-lg">Información</h2>
+      <details class="mb-2 text-sm">
+        <summary class="cursor-pointer">Términos y condiciones</summary>
+        <p class="mt-2">Prototipo académico sin ventas reales.</p>
+      </details>
+      <details class="mb-2 text-sm">
+        <summary class="cursor-pointer">Privacidad</summary>
+        <p class="mt-2">No se recopilan datos para uso comercial.</p>
+      </details>
+      <details class="text-sm">
+        <summary class="cursor-pointer">Sobre nosotros</summary>
+        <p class="mt-2">Marca ficticia de moda francesa.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2 class="mb-4 text-lg">Contacto</h2>
+      <p class="text-sm">Proyecto académico de 4Geeks.</p>
+      <p class="mt-2 text-sm">Sin atención comercial.</p>
+    </section>
+  </div>
+
+  <div class="border-t border-white/20 py-5 text-center text-xs">
+    RIVE ATELIER — Demostración académica
+  </div>
+</footer>
+
+</body>
+</html>
