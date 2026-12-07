@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rive Atelier, prototipo de moda francesa contemporánea. Descubre nuestras colecciones.">
+  <title>RIVE ATELIER | Moda francesa contemporánea</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="border-b border-black/10 bg-paper">
+  <div class="container-site flex flex-wrap items-center justify-between gap-4 py-5">
+    <a href="index.html" class="font-display text-xl tracking-widest">
+      RIVE ATELIER
+    </a>
+
+    <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-5 text-sm">
+      <a href="index.html">Inicio</a>
+      <a href="catalog.html">Colección</a>
+      <a href="cart.html">Carrito</a>
+
+      <details class="relative">
+        <summary class="cursor-pointer">Mi cuenta</summary>
+        <div class="absolute right-0 z-20 mt-2 w-44 border bg-white p-4">
+          <p class="text-sm">Cuenta de demostración</p>
+          <a href="cart.html" class="mt-2 block underline">Mis compras</a>
+        </div>
+      </details>
+    </nav>
+
+    <form action="catalog.html" class="flex w-full gap-2 sm:w-auto">
+      <label for="search" class="sr-only">Buscar productos</label>
+      <input id="search" name="q" type="search"
+        placeholder="Buscar productos"
+        class="field min-w-0 text-sm">
+      <button type="submit" class="btn-primary text-sm">Buscar</button>
+    </form>
+  </div>
+</header>
+
+
+<main id="contenido">
+  <section class="bg-ink text-white">
+    <div class="container-site grid items-center gap-10 py-16 md:grid-cols-2 md:py-24">
+      <div>
+        <p class="mb-5 text-sm tracking-widest text-gold">NUEVA COLECCIÓN</p>
+        <h1 class="text-5xl leading-tight md:text-7xl">
+          La elegancia de lo esencial.
+        </h1>
+        <p class="mt-6 max-w-md leading-relaxed">
+          Piezas atemporales inspiradas en las calles de París.
+          Diseñadas para acompañarte cada día.
+        </p>
+        <a href="catalog.html" class="mt-8 inline-block bg-paper px-8 py-4 text-ink">
+          Descubrir colección
+        </a>
+      </div>
+
+      <svg viewBox="0 0 500 500" class="w-full"
+        role="img" aria-label="Ilustración editorial de la colección">
+        <rect width="500" height="500" fill="#D8CDBB"/>
+        <path d="M70 500 V220 A180 180 0 0 1 430 220 V500" fill="#AD9061"/>
+        <circle cx="250" cy="115" r="55" fill="#F5F2EB"/>
+        <path d="M200 180 L150 210 L80 350 L150 385 L180 310 L175 470 H325 L320 310 L350 385 L420 350 L350 210 L300 180 Z"
+          fill="#536653" stroke="#202520" stroke-width="3"/>
+        <path d="M250 205 V470" stroke="#202520" stroke-width="3"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="container-site py-12" aria-labelledby="nuevos">
+    <h2 id="nuevos" class="section-title mb-8">Nuevos lanzamientos</h2>
+    <div class="grid grid-flow-col auto-cols-[72%] gap-5 overflow-x-auto sm:auto-cols-[46%] lg:auto-cols-[23.5%]">
+      <article class="product-card">
+  <a href="product.html" class="block">
+    <svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]"
+      role="img" aria-label="Ilustración de Camisa Saint-Germain">
+      <path d="M90 55 L125 35 L175 35 L210 55 L255 110 L210 140 L195 115 L195 255 L105 255 L105 115 L90 140 L45 110 Z" fill="#D8CDBB" stroke="#202520" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
+    <div class="p-4">
+      <h3 class="text-lg">Camisa Saint-Germain</h3>
+      <p class="mt-2 text-sm">89 €</p>
+    </div>
+  </a>
+</article>
+<article class="product-card">
+  <a href="catalog.html#pantalones" class="block">
+    <svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]"
+      role="img" aria-label="Ilustración de Pantalón Montmartre">
+      <path d="M90 40 H210 L225 265 H160 L150 130 L140 265 H75 Z" fill="#536653" stroke="#202520" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
+    <div class="p-4">
+      <h3 class="text-lg">Pantalón Montmartre</h3>
+      <p class="mt-2 text-sm">119 €</p>
+    </div>
+  </a>
+</article>
+<article class="product-card">
+  <a href="catalog.html#calzado" class="block">
+    <svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]"
+      role="img" aria-label="Ilustración de Mocasín Rivoli">
+      <path d="M45 160 Q90 155 115 100 L165 115 Q190 170 255 185 L265 220 H40 Z" fill="#775443" stroke="#202520" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
+    <div class="p-4">
+      <h3 class="text-lg">Mocasín Rivoli</h3>
+      <p class="mt-2 text-sm">139 €</p>
+    </div>
+  </a>
+</article>
+<article class="product-card">
+  <a href="catalog.html#accesorios" class="block">
+    <svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]"
+      role="img" aria-label="Ilustración de Bolso Madeleine">
+      <path d="M65 100 H235 L250 250 H50 Z M110 100 V75 Q150 10 190 75 V100" fill="#AD9061" stroke="#202520" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
+    <div class="p-4">
+      <h3 class="text-lg">Bolso Madeleine</h3>
+      <p class="mt-2 text-sm">159 €</p>
+    </div>
+  </a>
+</article>
+    </div>
+  </section>
+
+  <section class="container-site py-12" aria-labelledby="vendidos">
+    <h2 id="vendidos" class="section-title mb-8">Los más vendidos</h2>
+    <div class="grid grid-flow-col auto-cols-[72%] gap-5 overflow-x-auto sm:auto-cols-[46%] lg:auto-cols-[23.5%]">
+      <article class="product-card">
+  <a href="catalog.html#camisas" class="block">
+    <svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]"
+      role="img" aria-label="Ilustración de Camisa Marais">
+      <path d="M90 55 L125 35 L175 35 L210 55 L255 110 L210 140 L195 115 L195 255 L105 255 L105 115 L90 140 L45 110 Z" fill="#A9B6C2" stroke="#202520" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
+    <div class="p-4">
+      <h3 class="text-lg">Camisa Marais</h3>
+      <p class="mt-2 text-sm">79 €</p>
+    </div>
+  </a>
+</article>
+<article class="product-card">
+  <a href="catalog.html#pantalones" class="block">
+    <svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]"
+      role="img" aria-label="Ilustración de Pantalón Louvre">
+      <path d="M90 40 H210 L225 265 H160 L150 130 L140 265 H75 Z" fill="#414744" stroke="#202520" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
+    <div class="p-4">
+      <h3 class="text-lg">Pantalón Louvre</h3>
+      <p class="mt-2 text-sm">109 €</p>
+    </div>
+  </a>
+</article>
+<article class="product-card">
+  <a href="catalog.html#calzado" class="block">
+    <svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]"
+      role="img" aria-label="Ilustración de Mocasín Bastille">
+      <path d="M45 160 Q90 155 115 100 L165 115 Q190 170 255 185 L265 220 H40 Z" fill="#343434" stroke="#202520" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
+    <div class="p-4">
+      <h3 class="text-lg">Mocasín Bastille</h3>
+      <p class="mt-2 text-sm">129 €</p>
+    </div>
+  </a>
+</article>
+<article class="product-card">
+  <a href="catalog.html#accesorios" class="block">
+    <svg viewBox="0 0 300 300" class="aspect-square w-full bg-[#E9E4DB]"
+      role="img" aria-label="Ilustración de Bolso Opéra">
+      <path d="M65 100 H235 L250 250 H50 Z M110 100 V75 Q150 10 190 75 V100" fill="#916B60" stroke="#202520" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
+    <div class="p-4">
+      <h3 class="text-lg">Bolso Opéra</h3>
+      <p class="mt-2 text-sm">149 €</p>
+    </div>
+  </a>
+</article>
+    </div>
+    <div class="mt-10 text-center">
+      <a href="catalog.html" class="btn-secondary">Ver toda la colección</a>
+    </div>
+  </section>
+</main>
+
+<footer class="mt-16 bg-ink text-white">
+  <div class="container-site grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
+    <section>
+      <h2 class="text-xl tracking-widest">RIVE ATELIER</h2>
+      <p class="mt-4 text-sm">Elegancia cotidiana. Inspiración francesa.</p>
+    </section>
+
+    <section>
+      <h2 class="mb-4 text-lg">Colecciones</h2>
+      <ul class="space-y-2 text-sm">
+        <li><a href="catalog.html#calzado">Calzado</a></li>
+        <li><a href="catalog.html#camisas">Camisas</a></li>
+        <li><a href="catalog.html#pantalones">Pantalones</a></li>
+        <li><a href="catalog.html#accesorios">Accesorios</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="mb-4 text-lg">Información</h2>
+      <details class="mb-2 text-sm">
+        <summary class="cursor-pointer">Términos y condiciones</summary>
+        <p class="mt-2">Prototipo académico sin ventas reales.</p>
+      </details>
+      <details class="mb-2 text-sm">
+        <summary class="cursor-pointer">Privacidad</summary>
+        <p class="mt-2">No se recopilan datos para uso comercial.</p>
+      </details>
+      <details class="text-sm">
+        <summary class="cursor-pointer">Sobre nosotros</summary>
+        <p class="mt-2">Marca ficticia de moda francesa.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2 class="mb-4 text-lg">Contacto</h2>
+      <p class="text-sm">Proyecto académico de 4Geeks.</p>
+      <p class="mt-2 text-sm">Sin atención comercial.</p>
+    </section>
+  </div>
+
+  <div class="border-t border-white/20 py-5 text-center text-xs">
+    RIVE ATELIER — Demostración académica
+  </div>
+</footer>
+
+</body>
+</html>
